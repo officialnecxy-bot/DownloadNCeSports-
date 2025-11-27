@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download NCeSports | Play BGMI & Earn Money</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                fontFamily: {
+                    sans: ['Rajdhani', 'sans-serif'],
+                    heading: ['Teko', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#FFD700',
+                            orange: '#FF2E00',
+                            dark: '#050505',
+                            panel: '#0F0F0F'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: white; overflow-x: hidden; }
+        
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Neon Glow Text */
+        .neon-text {
+            text-shadow: 0 0 20px rgba(255, 46, 0, 0.5);
+        }
+
+        /* Background Grid */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+        }
+
+        /* Phone Mockup Frame */
+        .phone-frame {
+            box-shadow: 0 0 60px rgba(255, 46, 0, 0.25);
+            border: 12px solid #1a1a1a;
+            border-radius: 45px;
+            background: #000;
+            overflow: hidden;
+        }
+        /* Hide Scrollbar inside phone */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="fixed inset-0 bg-grid -z-10"></div>
+    <div class="fixed top-0 left-0 w-96 h-96 bg-brand-orange/20 rounded-full blur-[150px] -z-10"></div>
+    <div class="fixed bottom-0 right-0 w-96 h-96 bg-blue-600/10 rounded-full blur-[150px] -z-10"></div>
+
+    <nav class="w-full h-20 flex items-center justify-between px-6 md:px-20 max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+            <h1 class="text-3xl font-heading font-black tracking-wider italic transform -skew-x-12">
+                <span class="text-white">NC</span><span class="text-brand-orange neon-text">eSPORTS</span>
+            </h1>
+        </div>
+        <div class="hidden md:flex gap-8 font-bold uppercase tracking-widest text-sm text-gray-400">
+            <a href="#features" class="hover:text-white transition">Features</a>
+            <a href="#stats" class="hover:text-white transition">Stats</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+        <div class="flex gap-4 text-gray-400">
+            <a href="#" class="hover:text-brand-orange transition"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="hover:text-brand-orange transition"><i class="fab fa-discord text-xl"></i></a>
+        </div>
+    </nav>
+
+    <section class="min-h-[90vh] flex flex-col md:flex-row items-center justify-between px-6 md:px-20 max-w-7xl mx-auto pt-10 md:pt-0">
+        
+        <div class="md:w-1/2 z-10 text-center md:text-left mb-12 md:mb-0">
+            <span class="bg-brand-orange/20 text-brand-orange border border-brand-orange/50 px-3 py-1 rounded text-xs font-bold uppercase tracking-widest mb-4 inline-block animate-pulse-slow">
+                🏆 #1 BGMI Tournament Platform
+            </span>
+            <h1 class="text-6xl md:text-8xl font-heading font-bold leading-none mb-4">
+                PLAY BGMI <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-gold">WIN REAL CASH</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl mb-8 max-w-lg mx-auto md:mx-0">
+                Join daily scrims, create your clan, and withdraw your winnings instantly via UPI. The ultimate eSports experience is here.
+            </p>
+            
+            <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start items-center">
+                <a href="index.html" class="bg-brand-orange text-black px-8 py-4 rounded-xl font-bold text-xl flex items-center justify-center gap-3 hover:scale-105 transition shadow-lg shadow-orange-500/30">
+                    <i class="fab fa-android text-2xl"></i>
+                    <span>DOWNLOAD APP</span>
+                </a>
+                
+                <div class="glass px-6 py-4 rounded-xl flex items-center gap-4 border border-white/10 hover:border-brand-orange/30 transition">
+                    <div class="text-left">
+                        <div class="flex text-brand-gold text-xs mb-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="text-xs font-bold text-white">4.8 Rating</p>
+                    </div>
+                    <div class="h-8 w-[1px] bg-white/10"></div>
+                    <div class="text-left">
+                        <p class="text-brand-orange font-bold text-lg leading-none">10K+</p>
+                        <p class="text-[10px] text-gray-400 uppercase">Gamers</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="text-xs text-gray-500 mt-6"><i class="fas fa-shield-alt text-brand-gold"></i> 100% Safe & Secure Payments • Instant Withdrawal</p>
+        </div>
+
+        <div class="md:w-1/2 flex justify-center relative animate-float">
+            <div class="absolute inset-0 bg-brand-orange/20 blur-[100px] rounded-full"></div>
+            
+            <div class="phone-frame w-[320px] h-[650px] relative z-10 bg-[#050505] flex flex-col">
+                
+                <div class="h-8 w-full bg-black flex justify-between items-center px-6 text-white text-[10px] font-bold z-20">
+                    <span>9:41</span>
+                    <div class="flex gap-1.5"><i class="fas fa-signal"></i><i class="fas fa-wifi"></i><i class="fas fa-battery-full"></i></div>
+                </div>
+
+                <div class="px-5 py-4 flex justify-between items-center bg-black/80 backdrop-blur border-b border-white/5 z-20">
+                    <div class="flex items-center gap-2">
+                        <h3 class="text-lg font-heading font-black italic text-white">NC<span class="text-brand-orange">eSPORTS</span></h3>
+                    </div>
+                    <div class="bg-brand-orange/20 px-3 py-1 rounded-full text-xs text-brand-orange font-bold border border-brand-orange/50">₹ 12,400</div>
+                </div>
+
+                <div class="flex-1 overflow-y-auto no-scrollbar relative">
+                    
+                    <div class="mx-4 mt-4 rounded-2xl overflow-hidden h-48 relative border border-brand-orange/40 shadow-lg shadow-orange-900/30 group">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-1000 opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="bg-brand-gold text-black text-[8px] font-bold px-2 py-0.5 rounded uppercase mb-1 inline-block animate-pulse">#1 Victory</span>
+                            <h4 class="text-white font-bold text-xl leading-none italic">WINNER WINNER</h4>
+                            <p class="text-sm text-green-400 font-bold mt-1">Chicken Dinner 🍗</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-3 px-4 mt-6 overflow-x-auto no-scrollbar">
+                        <span class="bg-white text-black px-4 py-1.5 rounded-full text-[10px] font-bold whitespace-nowrap">ALL</span>
+                        <span class="bg-white/10 text-gray-400 px-4 py-1.5 rounded-full text-[10px] font-bold whitespace-nowrap border border-white/10">ERANGEL</span>
+                        <span class="bg-white/10 text-gray-400 px-4 py-1.5 rounded-full text-[10px] font-bold whitespace-nowrap border border-white/10">LIVIK</span>
+                    </div>
+
+                    <div class="px-4 mt-4 space-y-3 pb-20">
+                        <div class="bg-[#111] rounded-xl p-3 border border-white/5 flex gap-3 group hover:border-brand-orange/50 transition">
+                            <div class="w-24 h-20 rounded-lg overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover opacity-80">
+                                <div class="absolute bottom-0 w-full bg-black/70 text-[8px] text-center text-white py-0.5 font-bold">ERANGEL</div>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-center">
+                                <h5 class="text-sm font-bold text-white leading-tight mb-1">Squad | Rush Hour</h5>
+                                <div class="flex items-center gap-3 text-[10px] text-gray-400 mb-2">
+                                    <span><i class="far fa-clock text-brand-orange"></i> 4:00 PM</span>
+                                    <span>Pool: <b class="text-brand-gold">₹2,000</b></span>
+                                </div>
+                                <button class="w-full bg-brand-orange text-black text-[10px] font-bold py-1.5 rounded hover:bg-white transition">JOIN MATCH</button>
+                            </div>
+                        </div>
+                        <div class="bg-[#111] rounded-xl p-3 border border-white/5 flex gap-3 group hover:border-brand-orange/50 transition">
+                            <div class="w-24 h-20 rounded-lg overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1519810755548-39de21758377?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover opacity-80">
+                                <div class="absolute bottom-0 w-full bg-black/70 text-[8px] text-center text-white py-0.5 font-bold">MIRAMAR</div>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-center">
+                                <h5 class="text-sm font-bold text-white leading-tight mb-1">Duo | Sniper Only</h5>
+                                <div class="flex items-center gap-3 text-[10px] text-gray-400 mb-2">
+                                    <span><i class="far fa-clock text-brand-orange"></i> 6:30 PM</span>
+                                    <span>Pool: <b class="text-brand-gold">₹800</b></span>
+                                </div>
+                                <button class="w-full bg-white/10 text-gray-400 text-[10px] font-bold py-1.5 rounded cursor-not-allowed border border-white/10">FULL</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-16 bg-black/90 backdrop-blur flex justify-around items-center border-t border-white/10 z-20 px-2">
+                    <i class="fas fa-gamepad text-brand-orange text-xl"></i>
+                    <i class="fas fa-shopping-bag text-gray-600 text-xl"></i>
+                    <div class="w-10 h-10 rounded-full bg-brand-orange flex items-center justify-center -mt-6 border-4 border-black shadow-lg shadow-orange-500/50 text-black"><i class="fas fa-plus"></i></div>
+                    <i class="fas fa-shield-alt text-gray-600 text-xl"></i>
+                    <i class="fas fa-user text-gray-600 text-xl"></i>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-heading font-bold">WHY CHOOSE <span class="text-brand-orange">US?</span></h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass p-8 rounded-2xl hover:bg-white/5 transition border-t border-brand-orange/50">
+                <i class="fas fa-bolt text-4xl text-brand-gold mb-4"></i>
+                <h3 class="text-2xl font-bold mb-2">Instant Withdrawals</h3>
+                <p class="text-gray-400 text-sm">Get your winnings directly to your Bank or UPI within minutes.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:bg-white/5 transition border-t border-brand-orange/50">
+                <i class="fas fa-users text-4xl text-blue-500 mb-4"></i>
+                <h3 class="text-2xl font-bold mb-2">Clan System</h3>
+                <p class="text-gray-400 text-sm">Create your own eSports organization (Clan) for free and manage your squad.</p>
+            </div>
+            <div class="glass p-8 rounded-2xl hover:bg-white/5 transition border-t border-brand-orange/50">
+                <i class="fas fa-shield-alt text-4xl text-green-500 mb-4"></i>
+                <h3 class="text-2xl font-bold mb-2">Anti-Cheat Policy</h3>
+                <p class="text-gray-400 text-sm">Strict monitoring and secure room IDs ensure a fair gameplay experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="border-y border-white/10 bg-black/50 py-10">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-around text-center gap-8 md:gap-0">
+            <div><h3 class="text-5xl font-heading font-bold text-white">10K+</h3><p class="text-brand-orange tracking-widest text-sm uppercase">Active Players</p></div>
+            <div><h3 class="text-5xl font-heading font-bold text-white">₹5L+</h3><p class="text-brand-orange tracking-widest text-sm uppercase">Prize Distributed</p></div>
+            <div><h3 class="text-5xl font-heading font-bold text-white">500+</h3><p class="text-brand-orange tracking-widest text-sm uppercase">Daily Matches</p></div>
+        </div>
+    </section>
+
+    <footer class="pt-20 pb-10 px-4 text-center" id="contact">
+        <div class="max-w-3xl mx-auto mb-16">
+            <h2 class="text-4xl font-heading font-bold mb-6">READY TO DOMINATE?</h2>
+            <a href="index.html" class="bg-white text-black px-10 py-4 rounded-full font-bold text-xl hover:bg-brand-orange hover:text-white transition shadow-[0_0_30px_rgba(255,255,255,0.3)]">
+                JOIN NOW FOR FREE
+            </a>
+        </div>
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto text-sm text-gray-500">
+            <p>&copy; 2025 NCeSports. All rights reserved.</p>
+            <div class="flex gap-4 mt-4 md:mt-0">
+                <a href="https://profile-necxy.vercel.app/" target="_blank" class="hover:text-brand-orange flex items-center gap-2 transition duration-300">
+                    <i class="fas fa-code"></i> Developer: NECXY
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
